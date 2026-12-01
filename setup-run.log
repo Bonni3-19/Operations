@@ -1,0 +1,486 @@
+﻿2026-12-01 15:21:09.212   Log opened. (Time zone: UTC-06:00)
+2026-12-01 15:21:09.212   Setup version: Inno Setup version 6.7.3
+2026-12-01 15:21:09.212   Original Setup EXE: C:\Users\merce\Documents\EGI-MFG\Server\EGI-MFG-Server-Setup.exe
+2026-12-01 15:21:09.212   Setup command line: /SL5="$2909DE,23240982,872448,C:\Users\merce\Documents\EGI-MFG\Server\EGI-MFG-Server-Setup.exe" /SILENT /SUPPRESSMSGBOXES /NORESTART /LOG="C:\Users\merce\Documents\EGI-MFG\setup-run.log" 
+2026-12-01 15:21:09.212   Compatibility mode: Yes (DetectorsAppHealth DetectorsAdminProtection Installer)
+2026-12-01 15:21:09.212   Windows version: 10.0.26300
+2026-12-01 15:21:09.212   Windows architecture: x64 (64-bit)
+2026-12-01 15:21:09.212   Machine types supported by system: x86 x64
+2026-12-01 15:21:09.212   User privileges: Administrative
+2026-12-01 15:21:09.212   Administrative install mode: Yes
+2026-12-01 15:21:09.212   Install mode root key: HKEY_LOCAL_MACHINE
+2026-12-01 15:21:09.212   64-bit install mode: Yes
+2026-12-01 15:21:09.212   RedirectionGuard status for current process: Enabled in enforcing mode
+2026-12-01 15:21:09.212   Created protected temporary directory: C:\Users\merce\AppData\Local\Temp\is-T4DN7UFL8F.tmp
+2026-12-01 15:21:09.698   Starting the installation process.
+2026-12-01 15:21:09.698   Directory for uninstall files: C:\Program Files\EGI MFG Server
+2026-12-01 15:21:09.708   Will append to existing uninstall log: C:\Program Files\EGI MFG Server\unins000.dat
+2026-12-01 15:21:09.710   -- File entry --
+2026-12-01 15:21:09.710   Dest filename: C:\Program Files\EGI MFG Server\unins000.exe
+2026-12-01 15:21:09.710   Non-default bitness: 32-bit
+2026-12-01 15:21:09.714   Time stamp of our file: 2026-12-01 15:21:09.148
+2026-12-01 15:21:09.714   Dest file exists.
+2026-12-01 15:21:09.714   Time stamp of existing file: 2026-12-01 14:43:27.440
+2026-12-01 15:21:09.714   Version of our file: 51.1054.0.0
+2026-12-01 15:21:09.774   Version of existing file: 51.1054.0.0
+2026-12-01 15:21:09.774   Installing the file.
+2026-12-01 15:21:09.780   Leaving temporary file in place for now.
+2026-12-01 15:21:09.780   -- File entry --
+2026-12-01 15:21:09.782   Dest filename: C:\Program Files\EGI MFG Server\EGI-MFG-Server.exe
+2026-12-01 15:21:09.782   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:09.782   Dest file exists.
+2026-12-01 15:21:09.782   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:09.782   Installing the file.
+2026-12-01 15:21:09.823   Successfully installed the file.
+2026-12-01 15:21:09.823   -- File entry --
+2026-12-01 15:21:09.823   Dest filename: C:\Program Files\EGI MFG Server\_internal\admin.html
+2026-12-01 15:21:09.824   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:09.824   Dest file exists.
+2026-12-01 15:21:09.824   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:09.824   Installing the file.
+2026-12-01 15:21:09.825   Successfully installed the file.
+2026-12-01 15:21:09.825   -- File entry --
+2026-12-01 15:21:09.826   Dest filename: C:\Program Files\EGI MFG Server\_internal\base_library.zip
+2026-12-01 15:21:09.826   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:09.826   Dest file exists.
+2026-12-01 15:21:09.826   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:09.826   Installing the file.
+2026-12-01 15:21:09.849   Successfully installed the file.
+2026-12-01 15:21:09.849   -- File entry --
+2026-12-01 15:21:09.849   Dest filename: C:\Program Files\EGI MFG Server\_internal\calendar.html
+2026-12-01 15:21:09.849   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:09.849   Dest file exists.
+2026-12-01 15:21:09.849   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:09.849   Installing the file.
+2026-12-01 15:21:09.853   Successfully installed the file.
+2026-12-01 15:21:09.853   -- File entry --
+2026-12-01 15:21:09.853   Dest filename: C:\Program Files\EGI MFG Server\_internal\display.js
+2026-12-01 15:21:09.855   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:09.855   Dest file exists.
+2026-12-01 15:21:09.855   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:09.855   Installing the file.
+2026-12-01 15:21:09.855   Successfully installed the file.
+2026-12-01 15:21:09.855   -- File entry --
+2026-12-01 15:21:09.855   Dest filename: C:\Program Files\EGI MFG Server\_internal\EGI-Manboard-User-Guide.pdf
+2026-12-01 15:21:09.855   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:09.855   Dest file exists.
+2026-12-01 15:21:09.855   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:09.855   Installing the file.
+2026-12-01 15:21:09.911   Successfully installed the file.
+2026-12-01 15:21:09.911   -- File entry --
+2026-12-01 15:21:09.911   Dest filename: C:\Program Files\EGI MFG Server\_internal\egi.ico
+2026-12-01 15:21:09.911   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:09.911   Dest file exists.
+2026-12-01 15:21:09.911   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:09.911   Installing the file.
+2026-12-01 15:21:09.911   Successfully installed the file.
+2026-12-01 15:21:09.911   -- File entry --
+2026-12-01 15:21:09.911   Dest filename: C:\Program Files\EGI MFG Server\_internal\guide.html
+2026-12-01 15:21:09.911   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:09.911   Dest file exists.
+2026-12-01 15:21:09.911   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:09.911   Installing the file.
+2026-12-01 15:21:09.911   Successfully installed the file.
+2026-12-01 15:21:09.911   -- File entry --
+2026-12-01 15:21:09.911   Dest filename: C:\Program Files\EGI MFG Server\_internal\icon-192.png
+2026-12-01 15:21:09.911   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:09.911   Dest file exists.
+2026-12-01 15:21:09.911   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:09.911   Installing the file.
+2026-12-01 15:21:09.911   Successfully installed the file.
+2026-12-01 15:21:09.911   -- File entry --
+2026-12-01 15:21:09.911   Dest filename: C:\Program Files\EGI MFG Server\_internal\icon-512.png
+2026-12-01 15:21:09.911   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:09.911   Dest file exists.
+2026-12-01 15:21:09.911   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:09.911   Installing the file.
+2026-12-01 15:21:09.927   Successfully installed the file.
+2026-12-01 15:21:09.927   -- File entry --
+2026-12-01 15:21:09.927   Dest filename: C:\Program Files\EGI MFG Server\_internal\libcrypto-3.dll
+2026-12-01 15:21:09.927   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:09.927   Dest file exists.
+2026-12-01 15:21:09.927   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:09.927   Installing the file.
+2026-12-01 15:21:10.039   Successfully installed the file.
+2026-12-01 15:21:10.039   -- File entry --
+2026-12-01 15:21:10.039   Dest filename: C:\Program Files\EGI MFG Server\_internal\libffi-8.dll
+2026-12-01 15:21:10.039   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.039   Dest file exists.
+2026-12-01 15:21:10.039   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.039   Installing the file.
+2026-12-01 15:21:10.049   Successfully installed the file.
+2026-12-01 15:21:10.049   -- File entry --
+2026-12-01 15:21:10.049   Dest filename: C:\Program Files\EGI MFG Server\_internal\libssl-3.dll
+2026-12-01 15:21:10.049   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.049   Dest file exists.
+2026-12-01 15:21:10.049   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.049   Installing the file.
+2026-12-01 15:21:10.070   Successfully installed the file.
+2026-12-01 15:21:10.082   -- File entry --
+2026-12-01 15:21:10.082   Dest filename: C:\Program Files\EGI MFG Server\_internal\logo-red.png
+2026-12-01 15:21:10.082   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.082   Dest file exists.
+2026-12-01 15:21:10.082   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.082   Installing the file.
+2026-12-01 15:21:10.082   Successfully installed the file.
+2026-12-01 15:21:10.082   -- File entry --
+2026-12-01 15:21:10.086   Dest filename: C:\Program Files\EGI MFG Server\_internal\logo.png
+2026-12-01 15:21:10.086   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.086   Dest file exists.
+2026-12-01 15:21:10.086   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.086   Installing the file.
+2026-12-01 15:21:10.086   Successfully installed the file.
+2026-12-01 15:21:10.086   -- File entry --
+2026-12-01 15:21:10.086   Dest filename: C:\Program Files\EGI MFG Server\_internal\manifest.webmanifest
+2026-12-01 15:21:10.086   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.086   Dest file exists.
+2026-12-01 15:21:10.086   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.086   Installing the file.
+2026-12-01 15:21:10.086   Successfully installed the file.
+2026-12-01 15:21:10.086   -- File entry --
+2026-12-01 15:21:10.086   Dest filename: C:\Program Files\EGI MFG Server\_internal\material-map.js
+2026-12-01 15:21:10.086   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.086   Dest file exists.
+2026-12-01 15:21:10.086   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.086   Installing the file.
+2026-12-01 15:21:10.086   Successfully installed the file.
+2026-12-01 15:21:10.086   -- File entry --
+2026-12-01 15:21:10.086   Dest filename: C:\Program Files\EGI MFG Server\_internal\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll
+2026-12-01 15:21:10.086   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.086   Dest file exists.
+2026-12-01 15:21:10.086   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.086   Installing the file.
+2026-12-01 15:21:10.102   Successfully installed the file.
+2026-12-01 15:21:10.102   -- File entry --
+2026-12-01 15:21:10.102   Dest filename: C:\Program Files\EGI MFG Server\_internal\pyodbc.cp313-win_amd64.pyd
+2026-12-01 15:21:10.102   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.102   Dest file exists.
+2026-12-01 15:21:10.102   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.102   Installing the file.
+2026-12-01 15:21:10.102   Successfully installed the file.
+2026-12-01 15:21:10.102   -- File entry --
+2026-12-01 15:21:10.102   Dest filename: C:\Program Files\EGI MFG Server\_internal\python3.dll
+2026-12-01 15:21:10.102   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.102   Dest file exists.
+2026-12-01 15:21:10.102   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.102   Installing the file.
+2026-12-01 15:21:10.102   Successfully installed the file.
+2026-12-01 15:21:10.102   -- File entry --
+2026-12-01 15:21:10.102   Dest filename: C:\Program Files\EGI MFG Server\_internal\python313.dll
+2026-12-01 15:21:10.102   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.102   Dest file exists.
+2026-12-01 15:21:10.102   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.102   Installing the file.
+2026-12-01 15:21:10.246   Successfully installed the file.
+2026-12-01 15:21:10.248   -- File entry --
+2026-12-01 15:21:10.248   Dest filename: C:\Program Files\EGI MFG Server\_internal\queue.html
+2026-12-01 15:21:10.248   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.248   Dest file exists.
+2026-12-01 15:21:10.248   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.248   Installing the file.
+2026-12-01 15:21:10.250   Successfully installed the file.
+2026-12-01 15:21:10.250   -- File entry --
+2026-12-01 15:21:10.252   Dest filename: C:\Program Files\EGI MFG Server\_internal\select.pyd
+2026-12-01 15:21:10.252   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.252   Dest file exists.
+2026-12-01 15:21:10.252   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.252   Installing the file.
+2026-12-01 15:21:10.254   Successfully installed the file.
+2026-12-01 15:21:10.254   -- File entry --
+2026-12-01 15:21:10.254   Dest filename: C:\Program Files\EGI MFG Server\_internal\services.html
+2026-12-01 15:21:10.254   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.254   Dest file exists.
+2026-12-01 15:21:10.254   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.254   Installing the file.
+2026-12-01 15:21:10.256   Successfully installed the file.
+2026-12-01 15:21:10.256   -- File entry --
+2026-12-01 15:21:10.256   Dest filename: C:\Program Files\EGI MFG Server\_internal\setup.html
+2026-12-01 15:21:10.256   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.256   Dest file exists.
+2026-12-01 15:21:10.256   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.256   Installing the file.
+2026-12-01 15:21:10.258   Successfully installed the file.
+2026-12-01 15:21:10.258   -- File entry --
+2026-12-01 15:21:10.258   Dest filename: C:\Program Files\EGI MFG Server\_internal\sw.js
+2026-12-01 15:21:10.258   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.258   Dest file exists.
+2026-12-01 15:21:10.258   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.258   Installing the file.
+2026-12-01 15:21:10.260   Successfully installed the file.
+2026-12-01 15:21:10.260   -- File entry --
+2026-12-01 15:21:10.260   Dest filename: C:\Program Files\EGI MFG Server\_internal\tour.js
+2026-12-01 15:21:10.260   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.260   Dest file exists.
+2026-12-01 15:21:10.260   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.260   Installing the file.
+2026-12-01 15:21:10.262   Successfully installed the file.
+2026-12-01 15:21:10.262   -- File entry --
+2026-12-01 15:21:10.262   Dest filename: C:\Program Files\EGI MFG Server\_internal\tv.html
+2026-12-01 15:21:10.262   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.262   Dest file exists.
+2026-12-01 15:21:10.262   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.262   Installing the file.
+2026-12-01 15:21:10.264   Successfully installed the file.
+2026-12-01 15:21:10.264   -- File entry --
+2026-12-01 15:21:10.266   Dest filename: C:\Program Files\EGI MFG Server\_internal\unicodedata.pyd
+2026-12-01 15:21:10.266   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.266   Dest file exists.
+2026-12-01 15:21:10.266   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.266   Installing the file.
+2026-12-01 15:21:10.284   Successfully installed the file.
+2026-12-01 15:21:10.284   -- File entry --
+2026-12-01 15:21:10.284   Dest filename: C:\Program Files\EGI MFG Server\_internal\VCRUNTIME140.dll
+2026-12-01 15:21:10.285   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.285   Dest file exists.
+2026-12-01 15:21:10.285   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.285   Installing the file.
+2026-12-01 15:21:10.290   Successfully installed the file.
+2026-12-01 15:21:10.290   -- File entry --
+2026-12-01 15:21:10.290   Dest filename: C:\Program Files\EGI MFG Server\_internal\VCRUNTIME140_1.dll
+2026-12-01 15:21:10.290   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.290   Dest file exists.
+2026-12-01 15:21:10.291   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.291   Installing the file.
+2026-12-01 15:21:10.292   Successfully installed the file.
+2026-12-01 15:21:10.292   -- File entry --
+2026-12-01 15:21:10.292   Dest filename: C:\Program Files\EGI MFG Server\_internal\_bz2.pyd
+2026-12-01 15:21:10.293   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.293   Dest file exists.
+2026-12-01 15:21:10.293   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.293   Installing the file.
+2026-12-01 15:21:10.296   Successfully installed the file.
+2026-12-01 15:21:10.296   -- File entry --
+2026-12-01 15:21:10.296   Dest filename: C:\Program Files\EGI MFG Server\_internal\_cffi_backend.cp313-win_amd64.pyd
+2026-12-01 15:21:10.296   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.296   Dest file exists.
+2026-12-01 15:21:10.296   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.296   Installing the file.
+2026-12-01 15:21:10.302   Successfully installed the file.
+2026-12-01 15:21:10.302   -- File entry --
+2026-12-01 15:21:10.304   Dest filename: C:\Program Files\EGI MFG Server\_internal\_ctypes.pyd
+2026-12-01 15:21:10.304   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.304   Dest file exists.
+2026-12-01 15:21:10.304   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.304   Installing the file.
+2026-12-01 15:21:10.307   Successfully installed the file.
+2026-12-01 15:21:10.307   -- File entry --
+2026-12-01 15:21:10.307   Dest filename: C:\Program Files\EGI MFG Server\_internal\_decimal.pyd
+2026-12-01 15:21:10.307   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.307   Dest file exists.
+2026-12-01 15:21:10.307   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.307   Installing the file.
+2026-12-01 15:21:10.315   Successfully installed the file.
+2026-12-01 15:21:10.315   -- File entry --
+2026-12-01 15:21:10.315   Dest filename: C:\Program Files\EGI MFG Server\_internal\_hashlib.pyd
+2026-12-01 15:21:10.315   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.315   Dest file exists.
+2026-12-01 15:21:10.315   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.315   Installing the file.
+2026-12-01 15:21:10.319   Successfully installed the file.
+2026-12-01 15:21:10.319   -- File entry --
+2026-12-01 15:21:10.319   Dest filename: C:\Program Files\EGI MFG Server\_internal\_lzma.pyd
+2026-12-01 15:21:10.319   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.319   Dest file exists.
+2026-12-01 15:21:10.319   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.319   Installing the file.
+2026-12-01 15:21:10.322   Successfully installed the file.
+2026-12-01 15:21:10.322   -- File entry --
+2026-12-01 15:21:10.324   Dest filename: C:\Program Files\EGI MFG Server\_internal\_socket.pyd
+2026-12-01 15:21:10.324   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.324   Dest file exists.
+2026-12-01 15:21:10.324   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.324   Installing the file.
+2026-12-01 15:21:10.328   Successfully installed the file.
+2026-12-01 15:21:10.328   -- File entry --
+2026-12-01 15:21:10.328   Dest filename: C:\Program Files\EGI MFG Server\_internal\_ssl.pyd
+2026-12-01 15:21:10.328   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.328   Dest file exists.
+2026-12-01 15:21:10.328   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.328   Installing the file.
+2026-12-01 15:21:10.333   Successfully installed the file.
+2026-12-01 15:21:10.333   -- File entry --
+2026-12-01 15:21:10.333   Dest filename: C:\Program Files\EGI MFG Server\_internal\_uuid.pyd
+2026-12-01 15:21:10.333   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.333   Dest file exists.
+2026-12-01 15:21:10.333   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.333   Installing the file.
+2026-12-01 15:21:10.335   Successfully installed the file.
+2026-12-01 15:21:10.335   -- File entry --
+2026-12-01 15:21:10.335   Dest filename: C:\Program Files\EGI MFG Server\_internal\_wmi.pyd
+2026-12-01 15:21:10.335   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.335   Dest file exists.
+2026-12-01 15:21:10.335   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.335   Installing the file.
+2026-12-01 15:21:10.338   Successfully installed the file.
+2026-12-01 15:21:10.338   -- File entry --
+2026-12-01 15:21:10.338   Dest filename: C:\Program Files\EGI MFG Server\_internal\cryptography\hazmat\bindings\_rust.pyd
+2026-12-01 15:21:10.338   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.338   Dest file exists.
+2026-12-01 15:21:10.338   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.338   Installing the file.
+2026-12-01 15:21:10.519   Successfully installed the file.
+2026-12-01 15:21:10.520   -- File entry --
+2026-12-01 15:21:10.520   Dest filename: C:\Program Files\EGI MFG Server\_internal\cryptography-50.0.2.dist-info\INSTALLER
+2026-12-01 15:21:10.520   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.520   Dest file exists.
+2026-12-01 15:21:10.521   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.521   Installing the file.
+2026-12-01 15:21:10.521   Successfully installed the file.
+2026-12-01 15:21:10.522   -- File entry --
+2026-12-01 15:21:10.522   Dest filename: C:\Program Files\EGI MFG Server\_internal\cryptography-50.0.2.dist-info\METADATA
+2026-12-01 15:21:10.522   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.522   Dest file exists.
+2026-12-01 15:21:10.522   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.522   Installing the file.
+2026-12-01 15:21:10.523   Successfully installed the file.
+2026-12-01 15:21:10.523   -- File entry --
+2026-12-01 15:21:10.524   Dest filename: C:\Program Files\EGI MFG Server\_internal\cryptography-50.0.2.dist-info\RECORD
+2026-12-01 15:21:10.524   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.524   Dest file exists.
+2026-12-01 15:21:10.524   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.524   Installing the file.
+2026-12-01 15:21:10.525   Successfully installed the file.
+2026-12-01 15:21:10.525   -- File entry --
+2026-12-01 15:21:10.525   Dest filename: C:\Program Files\EGI MFG Server\_internal\cryptography-50.0.2.dist-info\REQUESTED
+2026-12-01 15:21:10.526   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.526   Dest file exists.
+2026-12-01 15:21:10.526   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.526   Installing the file.
+2026-12-01 15:21:10.526   Successfully installed the file.
+2026-12-01 15:21:10.527   -- File entry --
+2026-12-01 15:21:10.528   Dest filename: C:\Program Files\EGI MFG Server\_internal\cryptography-50.0.2.dist-info\WHEEL
+2026-12-01 15:21:10.528   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.528   Dest file exists.
+2026-12-01 15:21:10.528   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.528   Installing the file.
+2026-12-01 15:21:10.528   Successfully installed the file.
+2026-12-01 15:21:10.529   -- File entry --
+2026-12-01 15:21:10.529   Dest filename: C:\Program Files\EGI MFG Server\_internal\cryptography-50.0.2.dist-info\licenses\LICENSE
+2026-12-01 15:21:10.529   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.529   Dest file exists.
+2026-12-01 15:21:10.529   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.529   Installing the file.
+2026-12-01 15:21:10.530   Successfully installed the file.
+2026-12-01 15:21:10.530   -- File entry --
+2026-12-01 15:21:10.531   Dest filename: C:\Program Files\EGI MFG Server\_internal\cryptography-50.0.2.dist-info\licenses\LICENSE.APACHE
+2026-12-01 15:21:10.531   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.531   Dest file exists.
+2026-12-01 15:21:10.531   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.531   Installing the file.
+2026-12-01 15:21:10.532   Successfully installed the file.
+2026-12-01 15:21:10.532   -- File entry --
+2026-12-01 15:21:10.532   Dest filename: C:\Program Files\EGI MFG Server\_internal\cryptography-50.0.2.dist-info\licenses\LICENSE.BSD
+2026-12-01 15:21:10.532   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.532   Dest file exists.
+2026-12-01 15:21:10.532   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.532   Installing the file.
+2026-12-01 15:21:10.532   Successfully installed the file.
+2026-12-01 15:21:10.532   -- File entry --
+2026-12-01 15:21:10.532   Dest filename: C:\Program Files\EGI MFG Server\_internal\cryptography-50.0.2.dist-info\sboms\cryptography-rust.cyclonedx.json
+2026-12-01 15:21:10.532   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.532   Dest file exists.
+2026-12-01 15:21:10.532   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.532   Installing the file.
+2026-12-01 15:21:10.532   Successfully installed the file.
+2026-12-01 15:21:10.532   -- File entry --
+2026-12-01 15:21:10.532   Dest filename: C:\Program Files\EGI MFG Server\_internal\cryptography-50.0.2.dist-info\sboms\sbom.json
+2026-12-01 15:21:10.532   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.532   Dest file exists.
+2026-12-01 15:21:10.532   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.532   Installing the file.
+2026-12-01 15:21:10.532   Successfully installed the file.
+2026-12-01 15:21:10.532   -- File entry --
+2026-12-01 15:21:10.532   Dest filename: C:\Program Files\EGI MFG Server\_internal\guide\board-dark.png
+2026-12-01 15:21:10.532   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.532   Dest file exists.
+2026-12-01 15:21:10.532   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.532   Installing the file.
+2026-12-01 15:21:10.550   Successfully installed the file.
+2026-12-01 15:21:10.550   -- File entry --
+2026-12-01 15:21:10.550   Dest filename: C:\Program Files\EGI MFG Server\_internal\guide\board.png
+2026-12-01 15:21:10.550   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.550   Dest file exists.
+2026-12-01 15:21:10.550   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.550   Installing the file.
+2026-12-01 15:21:10.564   Successfully installed the file.
+2026-12-01 15:21:10.564   -- File entry --
+2026-12-01 15:21:10.564   Dest filename: C:\Program Files\EGI MFG Server\_internal\guide\calendar.png
+2026-12-01 15:21:10.564   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.564   Dest file exists.
+2026-12-01 15:21:10.564   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.564   Installing the file.
+2026-12-01 15:21:10.577   Successfully installed the file.
+2026-12-01 15:21:10.577   -- File entry --
+2026-12-01 15:21:10.577   Dest filename: C:\Program Files\EGI MFG Server\_internal\guide\floor-tv.png
+2026-12-01 15:21:10.577   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.577   Dest file exists.
+2026-12-01 15:21:10.577   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.577   Installing the file.
+2026-12-01 15:21:10.580   Successfully installed the file.
+2026-12-01 15:21:10.580   -- File entry --
+2026-12-01 15:21:10.580   Dest filename: C:\Program Files\EGI MFG Server\_internal\guide\material-map.png
+2026-12-01 15:21:10.580   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.580   Dest file exists.
+2026-12-01 15:21:10.580   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.580   Installing the file.
+2026-12-01 15:21:10.596   Successfully installed the file.
+2026-12-01 15:21:10.596   -- File entry --
+2026-12-01 15:21:10.596   Dest filename: C:\Program Files\EGI MFG Server\_internal\guide\tour.png
+2026-12-01 15:21:10.596   Time stamp of our file: 2026-12-01 15:20:56.000
+2026-12-01 15:21:10.596   Dest file exists.
+2026-12-01 15:21:10.596   Time stamp of existing file: 2026-12-01 14:43:14.000
+2026-12-01 15:21:10.596   Installing the file.
+2026-12-01 15:21:10.612   Successfully installed the file.
+2026-12-01 15:21:10.612   -- File entry --
+2026-12-01 15:21:10.612   Dest filename: C:\Program Files\EGI MFG Server\server-setup.ps1
+2026-12-01 15:21:10.612   Time stamp of our file: 2026-11-25 11:24:40.000
+2026-12-01 15:21:10.612   Dest file exists.
+2026-12-01 15:21:10.612   Time stamp of existing file: 2026-11-25 11:24:40.000
+2026-12-01 15:21:10.612   Installing the file.
+2026-12-01 15:21:10.612   Successfully installed the file.
+2026-12-01 15:21:10.612   -- File entry --
+2026-12-01 15:21:10.612   Dest filename: C:\Program Files\EGI MFG Server\_internal\downloads\EGI-MFG-Setup.exe
+2026-12-01 15:21:10.612   Time stamp of our file: 2026-12-01 15:20:58.000
+2026-12-01 15:21:10.612   Dest file exists.
+2026-12-01 15:21:10.612   Time stamp of existing file: 2026-12-01 14:43:16.000
+2026-12-01 15:21:10.612   Installing the file.
+2026-12-01 15:21:10.723   Successfully installed the file.
+2026-12-01 15:21:10.723   -- Icon entry --
+2026-12-01 15:21:10.723   Dest filename: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\EGI MFG Server\EGI MFG.lnk
+2026-12-01 15:21:10.723   Creating the icon.
+2026-12-01 15:21:10.845   Successfully created the icon.
+2026-12-01 15:21:10.854   -- Icon entry --
+2026-12-01 15:21:10.854   Dest filename: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\EGI MFG Server\EGI MFG Server Admin.lnk
+2026-12-01 15:21:10.855   Creating the icon.
+2026-12-01 15:21:10.855   Successfully created the icon.
+2026-12-01 15:21:10.865   -- Icon entry --
+2026-12-01 15:21:10.865   Dest filename: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\EGI MFG Server\EGI MFG Floor TV.lnk
+2026-12-01 15:21:10.865   Creating the icon.
+2026-12-01 15:21:10.865   Successfully created the icon.
+2026-12-01 15:21:10.865   -- Icon entry --
+2026-12-01 15:21:10.865   Dest filename: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\EGI MFG Server\EGI MFG Services & Rentals.lnk
+2026-12-01 15:21:10.865   Creating the icon.
+2026-12-01 15:21:10.865   Successfully created the icon.
+2026-12-01 15:21:10.881   -- Icon entry --
+2026-12-01 15:21:10.881   Dest filename: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\EGI MFG Server\EGI MFG Calendar.lnk
+2026-12-01 15:21:10.881   Creating the icon.
+2026-12-01 15:21:10.881   Successfully created the icon.
+2026-12-01 15:21:10.898   -- Icon entry --
+2026-12-01 15:21:10.898   Dest filename: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\EGI MFG Server\EGI MFG Server Data.lnk
+2026-12-01 15:21:10.899   Creating the icon.
+2026-12-01 15:21:10.901   Successfully created the icon.
+2026-12-01 15:21:10.905   -- Icon entry --
+2026-12-01 15:21:10.905   Dest filename: C:\Users\Public\Desktop\EGI MFG.lnk
+2026-12-01 15:21:10.905   Creating the icon.
+2026-12-01 15:21:10.905   Successfully created the icon.
+2026-12-01 15:21:10.913   Saving uninstall information.
+2026-12-01 15:21:10.913   Renaming uninstaller.
+2026-12-01 15:21:10.913   Deleting uninstall key left over from previous administrative 64-bit install.
+2026-12-01 15:21:10.913   Creating new uninstall key: HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Uninstall\{2C8B5E41-7A9F-4D36-8E2B-5F0C9A1D7E32}_is1
+2026-12-01 15:21:10.913   Writing uninstall key values.
+2026-12-01 15:21:10.913   Detected previous non administrative install? No
+2026-12-01 15:21:10.913   Detected previous administrative 32-bit install? No
+2026-12-01 15:21:10.929   Installation process succeeded.
+2026-12-01 15:21:17.141   Need to restart Windows? No
+2026-12-01 15:21:17.149   Deinitializing Setup.
+2026-12-01 15:21:17.154   Log closed.
